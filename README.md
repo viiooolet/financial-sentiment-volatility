@@ -20,6 +20,7 @@ result/
   图2_新闻情绪与指数波动率关系.png
   模型误差指标.md
   实验结果分析.md
+  Python金融舆情预测建模实验报告.docx
 ```
 
 ## 环境安装
@@ -48,6 +49,12 @@ python code\analyze_sentiment_volatility.py
 ```
 
 运行后，所有结果会自动保存到 `result/` 目录。
+
+若需要重新生成 Word 实验报告，可执行：
+
+```powershell
+python code\generate_report_docx.py
+```
 
 ## BERT情绪提取说明
 
@@ -79,6 +86,7 @@ python code\analyze_sentiment_volatility.py
 - `图1_真实波动率与预测结果对比.png`：真实波动率与两类模型预测结果对比。
 - `图2_新闻情绪与指数波动率关系.png`：新闻情绪得分与指数波动率的关系。
 - `实验结果分析.md`：可直接用于报告的中文实验结果分析文字。
+- `Python金融舆情预测建模实验报告.docx`：整理好的 Word 版中文实验报告。
 
 ## 方法说明
 
